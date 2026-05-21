@@ -83,19 +83,19 @@ footer {
     font-family: 'Roboto', sans-serif;
     font-size: 0.75rem;
     font-weight: 400;
-    color: #52525b;
+    color: #e4e4e7;
     letter-spacing: 0.02em;
     padding: 0 24px;
 }
 
 footer a {
-    color: #52525b;
+    color: #e4e4e7;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 footer a:hover {
-    color: #a1a1aa;
+    color: #ffffff;
 }
 
 .fade-in-up {
